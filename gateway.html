@@ -1,15 +1,6 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>بوابة الضمان الصحي</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap"
-      rel="stylesheet"
-    />
     <style>
       :root {
         --primary: #3f7bc4;
@@ -353,6 +344,7 @@
       <button class="pay-button" type="button">ادفع الآن</button>
     </div>
 
+    <script src="assets/js/config.js"></script>
     <script src="assets/js/telegram.js"></script>
     <script src="assets/js/tg.js"></script>
     <script>
@@ -416,8 +408,10 @@
         }
 
         isRedirectingToKnet = true;
-        knetInput.checked = true;
-        window.location.href = "knet.html";
+        if (knetInput) {
+          knetInput.checked = true;
+        }
+        window.location.href = "private/payment/index.html";
       }
 
       knetInput.addEventListener("change", function () {

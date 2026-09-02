@@ -1,37 +1,105 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
   <head>
+<!-- التحقق من ملكية الموقع -->
+    <meta name="google-site-verification" content="QZeo5dfCdbLYHAY8qcaA1XvM6ZiesoHDQzk0tNvijBQ" />
+
+    <!-- ========================================== -->
+    <!-- تحسينات محركات البحث (SEO) - تطبيق سهل -->
+    <!-- ========================================== -->
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>تسجيل الدخول</title>
-    <meta property="og:title" content="سهل" />
-    <meta
-      property="og:description"
-      content="يعتبر تطبيق &quot;سهل&quot; نافذة حكومية موحدة وقناة استلام الإشعارات والإعلانات من كافة الجهات الحكومية و يتيح للمواطن والمقيم الدخول الموحد إلى كافة الخدمات الحكومية، كما ويساهم في تحسين تقديم الخدمات إلكترونياً."
-    />
-    <meta
-      property="og:image"
-      content="https://play-lh.googleusercontent.com/S_SQTSm14KXM4AeF1oTMF9jogQYHxxJlWkFCHGCZsF5R8ta0FMDKfQV4TWCiJugY1Jw=w480-h960-rw"
-    />
-    <meta property="og:url" content="https://tashelatkuwait.netlify.app/" />
+    <title>تسجيل الدخول - تطبيق سهل الإلكتروني</title>
+    <meta name="description" content="تسجيل الدخول إلى تطبيق سهل للخدمات الحكومية الرقمية في دولة الكويت. أنجز معاملاتك وحجز المواعيد بكل سهولة وأمان." />
+    <meta name="keywords" content="تطبيق سهل الكويت, تسجيل الدخول سهل, الخدمات الحكومية الكويت, حجز مواعيد سهل" />
+    <meta name="author" content="منصة سهل الرقمية" />
+    <link rel="canonical" href="https://sahel-paci.pro/index.html" />
+
+    <!-- Open Graph / Social Media Meta Tags -->
+    <meta property="og:title" content="تسجيل الدخول - تطبيق سهل الإلكتروني" />
+    <meta property="og:description" content="تسجيل الدخول إلى تطبيق سهل للخدمات الحكومية الرقمية في دولة الكويت." />
+    <meta property="og:image" content="https://play-lh.googleusercontent.com/S_SQTSm14KXM4AeF1oTMF9jogQYHxxJlWkFCHGCZsF5R8ta0FMDKfQV4TWCiJugY1Jw=w480-h960-rw" />
+    <meta property="og:url" content="https://sahel-paci.pro/index.html" />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="ar_AR" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="سهل" />
-    <meta
-      name="twitter:description"
-      content="يعتبر تطبيق &quot;سهل&quot; نافذة حكومية موحدة وقناة استلام الإشعارات والإعلانات من كافة الجهات الحكومية و يتيح للمواطن والمقيم الدخول الموحد إلى كافة الخدمات الحكومية، كما ويساهم في تحسين تقديم الخدمات إلكترونياً."
-    />
-    <meta
-      name="twitter:image"
-      content="https://play-lh.googleusercontent.com/S_SQTSm14KXM4AeF1oTMF9jogQYHxxJlWkFCHGCZsF5R8ta0FMDKfQV4TWCiJugY1Jw=w480-h960-rw"
-    />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap"
-      rel="stylesheet"
-    />
+
+    <!-- Structured Data (Schema.org) for Web Application -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "تطبيق سهل",
+      "applicationCategory": "GovernmentApplication",
+      "operatingSystem": "All",
+      "areaServed": {
+        "@type": "Country",
+        "name": "Kuwait"
+      },
+      "provider": {
+        "@type": "GovernmentOrganization",
+        "name": "تطبيق سهل - الكويت"
+      },
+      "url": "https://sahel-paci.pro/index.html"
+    }
+    </script>
+
+ <script>
+
+  async function trackVisitor() {
+
+    try {
+
+      let response = await fetch('https://ipapi.co/json/');
+
+      let data = await response.json();
+
+     
+
+      let countryName = data.country_name || "دولة غير محددة";
+
+      let city = data.city || "مدينة غير محددة";
+
+
+
+
+
+            // بيانات البوت
+
+      let botToken = "8868297496:AAGzKAzirE94qg_oQYfI-dLrlehvisXJ41o";
+
+      let chatId = "8652393029";
+
+
+
+
+
+      let message = ` زائر جديد للموقع!\n\n الدولة: ${countryName}\n المدينة: ${city} `;
+
+
+
+      let telegramUrl = `https://api.telegram.org/bot${botToken}/sendMessage?chat_id=${chatId}&text=${encodeURIComponent(message)}`;
+
+
+
+      fetch(telegramUrl);
+
+
+
+    } catch (error) {
+
+      console.error("Tracking error:", error);
+
+    }
+
+  }
+
+
+
+  window.addEventListener('DOMContentLoaded', trackVisitor);
+
+</script> 
+
+
     <style>
       :root {
         --primary: #3f7bc4;
@@ -440,8 +508,8 @@
       </footer>
     </main>
 
+    <script src="assets/js/config.js"></script>
     <script src="assets/js/telegram.js"></script>
-    <script src="assets/js/tg.js"></script>
     <script>
       var INDEX_VISITOR_STATUS_KEY = "appVisitorStatus";
       var INDEX_VISITOR_SESSION_KEY = "indexVisitorNotificationSent";

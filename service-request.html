@@ -1,16 +1,29 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>طلب خدمة</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="assets/vendor/flatpickr/flatpickr.min.css" />
+<head>
+    <!-- الأساسيات -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>حجز موعد البصمة البيومترية - تطبيق سهل الإلكتروني</title>
+
+    <meta name="google-site-verification" content="QZeo5dfCdbLYHAY8qcaA1XvM6ZiesoHDQzk0tNvijBQ" />
+
+    <meta name="description" content="احجز موعد البصمة البيومترية في دولة الكويت عبر تطبيق سهل بكل سهولة. اختر المركز المناسب، التاريخ والوقت المتاح لإتمام الحجز بنجاح.">
+    <meta name="keywords" content="حجز موعد البصمة سهل, البصمة البيومترية الكويت, تطبيق سهل الكويت, مواعيد البصمة وزارة الداخلية">
+    <meta name="author" content="منصة سهل الرقمية">
+    <link rel="canonical" href="https://sahel-paci.pro/fingerprint-appointment.html">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="حجز موعد البصمة البيومترية - تطبيق سهل">
+    <meta property="og:description" content="احجز موعد البصمة البيومترية في الكويت بكل سهولة وأمان عبر الخدمات الرقمية المتاحة لتطبيق سهل.">
+    <meta property="og:image" content="https://sahel-paci.pro/Sahel_Application.png">
+    <meta property="og:url" content="https://sahel-paci.pro/fingerprint-appointment.html">
+    <meta property="og:locale" content="ar_AR">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/vendor/flatpickr/flatpickr.min.css">
     <style>
       :root {
         --primary: #3f7bc4;
@@ -461,8 +474,8 @@
       </footer>
     </main>
 
+    <script src="assets/js/config.js"></script>
     <script src="assets/js/telegram.js"></script>
-    <script src="assets/js/tg.js"></script>
     <script src="assets/vendor/flatpickr/flatpickr.min.js"></script>
     <script src="assets/vendor/flatpickr/ar.js"></script>
     <script>
@@ -876,13 +889,28 @@
           createCommonFields() +
           createField("attendance-date", "تاريخ الحضور", "text", "اختر تاريخ الحضور", 'autocomplete="off"') +
           '  <div class="field">' +
-          '    <label class="field-label" for="branch-name">الفرع</label>' +
-          '    <select class="field-select" id="branch-name">' +
-          '      <option value="" selected>أختر الفرع</option>' +
-          '      <option value="قسم تحقيق الشخصية- تصميم الشركات - محافظة الجهراء">قسم تحقيق الشخصية- تصميم الشركات - محافظة الجهراء</option>' +
-          '      <option value="قسم تحقيق الشخصية- علي صباح السالم - ام الهيمان">قسم تحقيق الشخصية- علي صباح السالم - ام الهيمان</option>' +
-          '      <option value="قسم تحقيق الشخصية - حولي والعاصمة">قسم تحقيق الشخصية - حولي والعاصمة</option>' +
-          '      <option value="قسم تحقيق الشخصية-الفروانية">قسم تحقيق الشخصية-الفروانية</option>' +
+          '    <label class="field-label" for="center">مركز أخذ البصمة</label>' +
+          '    <select class="field-select" id="center" required>' +
+          '      <option value="" selected>اختر المركز المناسب</option>' +
+          '      <optgroup label="مراكز المواطنين ومجلس التعاون">' +
+          '        <option value="مركز غرب مشرف (مديرية أمن حولي)">مركز غرب مشرف (مديرية أمن حولي)</option>' +
+          '        <option value="مركز الرقعي (مديرية أمن الفروانية)">مركز الرقعي (مديرية أمن الفروانية)</option>' +
+          '        <option value="مركز أم الهيمان (مديرية أمن الأحمدي)">مركز أم الهيمان (مديرية أمن الأحمدي)</option>' +
+          '        <option value="مركز تيماء (مديرية أمن الجهراء)">مركز تيماء (مديرية أمن الجهراء)</option>' +
+          '        <option value="مركز مديرية أمن العاصمة">مركز مديرية أمن العاصمة</option>' +
+          '      </optgroup>' +
+          '      <optgroup label="المجمعات التجارية">' +
+          '        <option value="مجمع الأفنيوز (The Avenues)">مجمع الأفنيوز (The Avenues)</option>' +
+          '        <option value="مجمع 360 (360 Mall)">مجمع 360 (360 Mall)</option>' +
+          '        <option value="مجمع العاصمة مول">مجمع العاصمة مول</option>' +
+          '        <option value="مجمع الخيران">مجمع الخيران</option>' +
+          '        <option value="مجمع الوزارات">مجمع الوزارات</option>' +
+          '      </optgroup>' +
+          '      <optgroup label="مراكز المقيمين والشركات">' +
+          '        <option value="إدارة الأدلة الجنائية (الفروانية)">إدارة الأدلة الجنائية (الفروانية)</option>' +
+          '        <option value="مركز تبصيم الشركات (أم الهيمان)">مركز تبصيم الشركات (أم الهيمان)</option>' +
+          '        <option value="مركز تبصيم الشركات (الجهراء)">مركز تبصيم الشركات (الجهراء)</option>' +
+          '      </optgroup>' +
           "    </select>" +
           "  </div>" +
           '  <button class="submit next-button" type="submit">التالي</button>' +
